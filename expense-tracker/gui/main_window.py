@@ -6,6 +6,7 @@ from utils.config import MONZO_ACCESS_TOKEN
 from gui.charts import ChartsWindow
 
 
+# Main window
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()

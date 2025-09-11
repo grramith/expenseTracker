@@ -38,7 +38,7 @@ class ChartsWindow(QWidget):
             category_totals[cat] += abs(amt)
 
 
-        # Monthly totals
+        # Monthly totals calculation
         monthly_totals = collections.defaultdict(float)
         for date, amt in zip(dates, amounts):
             ym = date.strftime("%Y-%m")
